@@ -1,4 +1,4 @@
-export function toggleDropDown (dropdownIdSelector, arrowIdSelector ,showClass, arrowClass) {
-    dropdownIdSelector.classlist.toggle(showClass)
-    arrowIdSelector.classlist.toggle(arrowClass)
+export function toggleDropDown(dropdownEl, arrowEl, showClass, arrowClass) {
+  dropdownEl.classList.toggle(showClass);
+  arrowEl.classList.toggle(arrowClass);
 }
